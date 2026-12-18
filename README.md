@@ -5,12 +5,15 @@
 [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/duwiayuningtiyas572-gif/pump17-probe-pyramid/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
 
 Probe small, pyramid only what the market proves, bank the far tail. A
-deterministic paper-trading bot for make.fun's pump.fun replay: cheap probes
-on coins with broad fresh buying, ladder adds that must be earned by a
-rising value-to-cost ratio with buyers still arriving, partial banks at
-large multiples, a trailing floor once a position has run, fast stops and
-a stale-slot clock so the five position slots keep working, and an equity
-guard that shrinks adds as drawdown deepens.
+deterministic paper-trading bot for make.fun's pump.fun replay: tiny probes
+into fresh launches pulling broad, mostly one-way inflow, entered on a small
+dip off the recent peak rather than on the vertical print, and never after
+the creator has sold. Ladder adds must be earned by a rising value-to-cost
+ratio with buyers still arriving; winners are banked in slices at far
+multiples with a trailing floor under the runner, while losers are cut on a
+stop, a flow reversal, or a stale-slot clock so the five position slots keep
+rotating into new launches. An equity guard shrinks every order as drawdown
+from the equity peak deepens.
 
 ## Run it
 
